@@ -1,23 +1,22 @@
-import logo from './logo.svg';
+import React from 'react';
 import './App.css';
+import CurrencyConverter from './components/CurrencyConverter';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+    <div className="app">
+      <header className="app-header">
+        <p className="author-info">503-Guruh: Xatamova Feruzaxon Qaxramonjon qizi</p>
+        <h1>💱 Valyuta Konvertori</h1>
+        <p>O'zbekistondagi Banklarning O'zaro Kurslar</p>
+        <p className="api-source">📊 Ma'lumot Manbasi: O'zbekiston Milliy Banki (NBU)</p>
       </header>
+      <main className="app-main">
+        <CurrencyConverter />
+      </main>
+      <footer className="app-footer">
+        <p>© 2025 Valyuta Konvertori</p>
+      </footer>
     </div>
   );
 }

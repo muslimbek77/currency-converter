@@ -1,70 +1,143 @@
-# Getting Started with Create React App
+# 💱 Valyuta Konvertori
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+O'zbekistonda turli banklarning API-idan valyuta kurslarini oladi va React.js orqali ishlaydi zamonaviy web-sayt.
 
-## Available Scripts
+## 🎓 Loyihani Tayyorlagan: 503-Guruh - Xatamova Feruzaxon Qaxramonjon qizi
 
-In the project directory, you can run:
+## ✨ Xususiyatlar
 
-### `npm start`
+- ✅ **Real vaqtda kurs yangillash** - Har 5 minutda avtomatik yangilash
+- ✅ **Ko'p valyuta ko'llab-ko'llash** - USD, EUR, RUB, GBP, JPY, CNY, KZT, UZS
+- ✅ **Iki yo'nalish konvertatsiya** - Valyutalar o'rtasida istalgan yo'nalishda konvertatsiya
+- ✅ **Valyuta almashtirish** - Tez almashtirish tugmasi
+- ✅ **Mavjud kurslar** - Barcha valyutalarning hozirgi kursini ko'rish
+- ✅ **O'zbekcha interfeys** - To'liq o'zbekcha foydalanuvchi interfeysi
+- ✅ **Responsive dizayn** - Barcha qurilmalarda mukammal ishlash
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🛠 Texnologiyalar
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- **React 18+** - Frontend framework
+- **Create React App** - Loyihani tezkor qurish
+- **CSS3** - Zamonaviy styling
+- **Fetch API** - API-dan ma'lumot olish
+- **JavaScript ES6+** - Modern JavaScript
 
-### `npm test`
+## 📦 O'rnatish
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```bash
+# Repositoriyani klonlash
+git clone <repository-url>
+cd currency-converter
 
-### `npm run build`
+# Bog'liqliklarni o'rnatish
+npm install
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+# Dev serverni ishga tushirish
+npm start
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+# Production uchun build qilish
+npm run build
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+# Build qilingan faillarni ko'rsatish
+npm run serve
+```
 
-### `npm run eject`
+## 🌐 Foydalanish
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+1. **Valyuta tanlang**: Pastki va ortiga bo'lgan valyutalarni tanla
+2. **Miqdor kiriting**: Konvertatsiya qilmoqchi bo'lgan miqdorni kiriting
+3. **Natijavni ko'rish**: Konvertatsiya qilgan miqdor avtomatik ravishda ko'rsatiladi
+4. **Kurslarni yangilash**: 🔄 tugmasini bosib yangi kurslarni olish
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 📊 API Manbalar
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Loyiha quyidagi O'zbekistonlik bank API-laridan foydalanadi:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+- **NBU** (O'zbekiston Milliy Banki) - Rasmiy valyuta kurslar
+- **Turli kommertsial banklar** - Ular uchun mavjud bo'lsa
 
-## Learn More
+*Hozir mock-ma'lumotlar (namunalar) ishlatilyapti. Haqiqiy API-ga ulanish uchun bank ilovalarina qo'shimcha talab qilish kerak.*
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🏗️ Proyekt Strukturasi
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```
+currency-converter/
+├── src/
+│   ├── components/
+│   │   ├── CurrencyConverter.js        # Asosiy konvertor komponenti
+│   │   └── CurrencyConverter.css       # Konvertor uslublari
+│   ├── services/
+│   │   └── currencyService.js          # API va valyuta xizmatlari
+│   ├── App.js                          # Asosiy ilovа komponenti
+│   ├── App.css                         # Ilovа uslublari
+│   ├── index.js                        # Kirish nuqtasi
+│   ├── index.css                       # Global uslublar
+│   └── logo.svg
+├── public/
+│   ├── index.html
+│   └── favicon.ico
+├── package.json
+└── README.md
+```
 
-### Code Splitting
+## 🔧 Muhim Funktsiyalar
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### CurrencyConverter.js
+Asosiy konvertor komponenti. Quyidagini amalga oshiradi:
+- Valyuta kurslarini yukla
+- Valyuta o'rtasida konvertatsiya qil
+- Real vaqtda yangilashni ko'llab-kol
+- Hatoliklarni boshqar
 
-### Analyzing the Bundle Size
+### currencyService.js
+Valyuta xizmatlari. Quyidagini ta'minlaydi:
+- NBU API-dan ma'lumotlarni olish
+- Mock-ma'lumotlarni boshqarish
+- Valyuta konvertatsiya logikasi
+- Favorit juftliklari
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 🎨 Interfeys Xususiyatlari
 
-### Making a Progressive Web App
+- **Gradient Fon** - Zamonaviy gradiyent fon
+- **Smooth Animatsiya** - Yumshoq o'tishlar va animatsiyalar
+- **Hover Effektlari** - Tugmalardagi interaktiv effektlar
+- **Responsive Grid** - Kurslarning mos grid tasviri
+- **Dark/Light Compatibility** - Turli tema bilan mosliq
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 📱 Responsive Breakpoints
 
-### Advanced Configuration
+- **Desktop**: 1200px+ 
+- **Tablet**: 768px - 1199px
+- **Mobile**: < 768px
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## 🐛 Muammolarni Hal Qilish
 
-### Deployment
+### Kurslar yuklanmayotgan bo'lsa
+1. Browser konsoli (F12) ni oching
+2. Network tab'ini tekshiring
+3. CORS muammolari bo'lsa proxy ishlatilayotganini tekshiring
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+### API xatolari
+- Internet ulanishini tekshiring
+- Bank APIlarining mavjudligini tekshiring
+- Server logsida xatolarni tekshiring
 
-### `npm run build` fails to minify
+## 🚀 Keling Boshlaylik!
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```bash
+npm start
+```
+
+So'ng brauzerda `http://localhost:3000` ni oching.
+
+## 📝 Litsenziya
+
+Bu loyiha ta'lim maqsadida yaratilgan.
+
+## 👥 Foydalanuvchi Fikri
+
+Agar biror taklif yoki muammongiz bo'lsa, iltimos issue yuboringiz yoki pull request qiling.
+
+---
+
+**Muvaffaqiyat!** 🎉
